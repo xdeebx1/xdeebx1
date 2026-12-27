@@ -1,112 +1,127 @@
 <div align="center">
-
-# Hi, I'm Ahmed Deeb 👋
-
-### AI Engineer, Full-Stack & Cross-Platform Developer
-### Computer Science & Artificial Intelligence
-
-I build explainable AI and computer vision systems, full-stack web applications,
-cross-platform educational platforms, and practical software tools.
-
-<p>
-  <a href="https://github.com/xdeebx1"><img src="https://img.shields.io/badge/GitHub-xdeebx1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://wa.me/201283865399"><img src="https://img.shields.io/badge/WhatsApp-01283865399-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-  <a href="https://t.me/+201283865399"><img src="https://img.shields.io/badge/Telegram-01283865399-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="https://www.instagram.com/priv._h_ahmmed?gwpx=dXVpMzU5eGFyczg3&utm_source=qr"><img src="https://img.shields.io/badge/Instagram-priv._h__ahmmed-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://www.facebook.com/share/1G7hmb99k1/?mibextid=wwXIfr"><img src="https://img.shields.io/badge/Facebook-Ahmed_Deeb-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-  <a href="mailto:dyba8561@gmail.com"><img src="https://img.shields.io/badge/Gmail-dyba8561%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-</p>
-
+  <img src="assets/hero-banner.png" width="100%" alt="Ahmed Deeb — أحمد ديب | Computer Science & AI · Computer Vision · Full-Stack" />
 </div>
 
----
-
-## 💫 About Me
-
-- 🧠 Specializing in **Computer Science & Artificial Intelligence**, with focused interests in **Machine Learning, Deep Learning, Explainable AI, Computer Vision, and Medical AI**
-- 🌐 Hands-on experience building full-stack web applications, native Android apps, Windows desktop apps, and cross-platform systems
-- 🩺 Developing explainable clinical decision-support systems, including AI-assisted sepsis prediction and chest X-ray analysis
-- 📚 Building and managing multi-platform educational platforms and interactive learning tools, including founding **Deep Learn** for beginner-friendly Python and JavaScript education
-- 🎨 Crafting dark-mode 3D web experiences, AI assistants, and practical software/retail solutions
-- 👁️ Prototyping computer vision applications with Python and OpenCV
-
----
-
-## 🚀 Featured Projects
-
-| Project | What it is | Tech |
-| :--- | :--- | :--- |
-| **AURA-Sepsis-CDSS** ⭐ | Explainable AI clinical decision-support platform combining clinical prediction with chest X-ray analysis and model interpretability | Python, PyTorch, torchxrayvision, SHAP, FastAPI, React |
-| **Al-Arrab** ⭐ | Multi-platform educational LMS for web, Android, and Windows Desktop | React, Kotlin Multiplatform, Jetpack Compose, Supabase |
-| **[B² Physics](https://github.com/xdeebx1/B-Physics)** ⭐ | Bilingual physics education platform with interactive lessons and learning experiences | React, Next.js, Tailwind CSS |
-| **Deep Learn** ⭐ | Beginner-friendly Python and JavaScript educational platform founded by Ahmed Deeb | Python, JavaScript, Web |
-| **Harreef English** | Educational platform for English-language learning | React, Tailwind CSS, Supabase |
-| **Qahwat Al-Mobarmageen** | Programming, technology, and developer community platform | Next.js, React, Tailwind CSS |
-| **3D Developer Portfolio + Deep Assist** | Interactive dark-mode 3D portfolio with smooth scrolling and a bilingual AI assistant | React, Spline 3D, Lenis, Gemini API, Vercel |
-| **Sesame Seed Impurity Detector** | Computer vision prototype for detecting black clay impurities in sesame seeds from a webcam stream | Python, OpenCV |
-
----
-
-## 🛠️ Tech Stack
+<h1 align="center">Ahmed Deeb | أحمد ديب</h1>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,kotlin,cpp,js,ts,react,nextjs,tailwind,html,css,fastapi,supabase,pytorch,sklearn,opencv,git,github,vscode,androidstudio,idea,vercel,linux,kali" alt="Tech Stack" />
+  <strong>AI &amp; Computer Vision Developer · Full-Stack Developer</strong><br/>
+  Computer Science &amp; Artificial Intelligence Student — SGU · Egypt
 </p>
 
-- **Programming Languages:** Python, Java, Kotlin, C++, JavaScript, TypeScript
-- **Frontend & UI:** React.js, Next.js, Tailwind CSS, Lenis, Spline 3D
-- **Backend & Databases:** FastAPI, Supabase
-- **Mobile & Desktop:** Android, Jetpack Compose, Kotlin Multiplatform
-- **AI & Machine Learning:** PyTorch, scikit-learn, XGBoost, SHAP
-- **Computer Vision:** OpenCV, torchxrayvision
-- **Tools & Platforms:** Git, GitHub, VS Code, Android Studio, IntelliJ IDEA, Ollama, Vercel, Hugging Face Spaces
-- **Operating Systems:** Zorin OS, Kali Linux
+<p align="center">
+  <a href="https://www.linkedin.com/in/ahmed-deeb-3187a7431"><strong>LinkedIn</strong></a> ·
+  <a href="https://github.com/xdeebx1"><strong>GitHub</strong></a> ·
+  <a href="mailto:dyba8561@gmail.com"><strong>Email</strong></a>
+</p>
 
 ---
 
-## 🎓 Certificates
+## 👨‍💻 About Me | نبذة عني
 
-- **ITI / Creativa — React Frontend Summer Training Track**
-  - Completed in **October 2026**
-  - Certificate collected at Suez Canal University in Ismailia
+I build AI that runs on the visitor's own device. A leaf photographed in the browser comes back with its disease class, an X-ray is classified without the image leaving the phone, a recitation is compared word by word with the Uthmani text. Around those models I build the full-stack side too: React and Next.js interfaces, PostgreSQL, and a deployment on Vercel that people can open. I study Computer Science & Artificial Intelligence at SGU.
+
+أنا **أحمد ديب**، طالب علوم الحاسب والذكاء الاصطناعي في جامعة الصالحية الجديدة. أبني تطبيقات ذكاء اصطناعي تعمل داخل المتصفح، فتقرأ صورة النبات أو الأشعة على جهاز المستخدم نفسه، وأبني حولها منصات ويب كاملة. أهتم بأن يفهم المستخدم سبب إجابة النموذج، لا أن يرى رقمًا فقط.
+
+```ts
+const ahmed = {
+  name: "Ahmed Deeb",
+  nameAr: "أحمد ديب",
+  location: "Egypt",
+  education: "Computer Science & Artificial Intelligence · SGU",
+  focus: ["Computer Vision", "Applied AI", "Full-Stack Web"],
+  stack: ["PyTorch", "TensorFlow", "ONNX Runtime", "React", "Next.js"],
+  shipped: ["Dr. Nabta", "Dr. Medix", "FashionVision", "رتّل", "أثر", "شغل عفاريت"],
+} as const;
+```
 
 ---
 
-## 📊 GitHub Stats
+## 🚀 Selected Projects | مشاريعي
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://aiplantdoctor-six.vercel.app"><img src="assets/card-nabta.png" width="100%" alt="DR. NABTA — plant disease diagnosis and care in the browser" /></a><br/>
+      <sub><a href="https://aiplantdoctor-six.vercel.app">Live Preview</a> · <a href="https://github.com/xdeebx1/AI-PLANTDOCTOR">Source Code</a></sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://dr-ai-nu.vercel.app"><img src="assets/card-medix.png" width="100%" alt="DR. MEDIX — private health information with in-browser X-ray models" /></a><br/>
+      <sub><a href="https://dr-ai-nu.vercel.app">Live Preview</a> · <a href="https://github.com/xdeebx1/DRAi">Source Code</a></sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://ai-fashion-sgu.vercel.app"><img src="assets/card-fashion.png" width="100%" alt="FASHIONVISION — a Fashion-MNIST CNN opened stage by stage" /></a><br/>
+      <sub><a href="https://ai-fashion-sgu.vercel.app">Live Preview</a> · <a href="https://github.com/xdeebx1/ai-Fashion-sgu">Source Code</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://shoghl-afareet-beta.vercel.app"><img src="assets/card-shoghl.png" width="100%" alt="SHOGHL AFARIT — a scroll-driven tribute to the cartoon" /></a><br/>
+      <sub><a href="https://shoghl-afareet-beta.vercel.app">Live Preview</a> · <a href="https://github.com/xdeebx1/shoghl-afareet">Source Code</a></sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://ratel-five.vercel.app"><img src="assets/card-ratel.png" width="100%" alt="RATEL — Quran recitation compared word by word" /></a><br/>
+      <sub><a href="https://ratel-five.vercel.app">Live Preview</a> · <a href="https://github.com/xdeebx1/ratel">Source Code</a></sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://athar-ten-indol.vercel.app"><img src="assets/card-athar.png" width="100%" alt="ATHAR — a quiet space for the people we loved" /></a><br/>
+      <sub><a href="https://athar-ten-indol.vercel.app">Live Preview</a> · <a href="https://github.com/xdeebx1/athar">Source Code</a></sub>
+    </td>
+  </tr>
+</table>
+
+<sub>Previews are real screenshots of each live site. On narrower screens, scroll the project row horizontally if needed.</sub>
+
+**More explorations:** [All public repositories](https://github.com/xdeebx1?tab=repositories)
+
+---
+
+## 🧰 Tech Toolbox | الأدوات والتقنيات
 
 <div align="center">
-
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=xdeebx1&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=false" alt="Ahmed Deeb GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xdeebx1&layout=compact&theme=tokyonight&hide_border=false&count_private=false" alt="Ahmed Deeb Top Languages" />
-
+  <img src="assets/toolbox.png" width="100%" alt="Technology tiles for Python, PyTorch, TensorFlow, Keras, ONNX Runtime, scikit-learn, OpenCV, FastAPI, Node.js, TypeScript, JavaScript, React, Next.js, Tailwind CSS, Kotlin, Jetpack Compose, PostgreSQL and Git" />
 </div>
+
+**Languages:** Python · TypeScript · JavaScript · Java · Kotlin · C++  
+**AI & Machine Learning:** PyTorch · TensorFlow · Keras · scikit-learn · XGBoost · SHAP · ONNX Runtime  
+**Computer Vision:** OpenCV · torchxrayvision  
+**Frontend & UI:** React.js · Next.js · Tailwind CSS · Lenis · GSAP · Spline 3D  
+**Backend & Data:** Node.js · FastAPI · PostgreSQL (Neon) · Supabase  
+**Mobile & Desktop:** Android · Jetpack Compose · Kotlin Multiplatform  
+**Tools & Platforms:** Git · GitHub · VS Code · Android Studio · IntelliJ IDEA · Ollama · Vercel · Hugging Face Spaces  
+**Systems:** Zorin OS · Kali Linux
+
+*I pick tools by what each project needs; this is a toolbox, not a proficiency ranking.*
 
 ---
 
-## 📫 Contact & Socials
+## ✨ Highlights & Current Focus | أبرز الأعمال والاهتمامات
 
-<p align="left">
-  <a href="https://github.com/xdeebx1"><img src="https://img.shields.io/badge/GitHub-xdeebx1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://wa.me/201283865399"><img src="https://img.shields.io/badge/WhatsApp-01283865399-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-  <a href="https://t.me/+201283865399"><img src="https://img.shields.io/badge/Telegram-01283865399-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="https://www.instagram.com/priv._h_ahmmed?gwpx=dXVpMzU5eGFyczg3&utm_source=qr"><img src="https://img.shields.io/badge/Instagram-priv._h__ahmmed-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://www.facebook.com/share/1G7hmb99k1/?mibextid=wwXIfr"><img src="https://img.shields.io/badge/Facebook-Ahmed_Deeb-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-  <a href="mailto:dyba8561@gmail.com"><img src="https://img.shields.io/badge/Gmail-dyba8561%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-</p>
+- 🌱 **Models in the browser:** Plant and medical image classifiers that run on the visitor's own device with ONNX Runtime, so the photo never has to leave it.
+- 🕌 **Arabic-first products:** رتّل for Quran memorisation and أثر for remembrance, built around the Uthmani text, right-to-left layout and Arabic typography.
+- 🧪 **Showing the working:** FashionVision opens a convolutional network stage by stage, so a prediction can be followed instead of just trusted.
+- 🎓 **Coursework and certificates:** Third-year Computer Science & AI at SGU, with Claude Academy and IBM SkillsBuild AI Fundamentals certificates.
 
-- 💻 **GitHub:** [github.com/xdeebx1](https://github.com/xdeebx1)
-- 💬 **WhatsApp:** [+20 128 386 5399](https://wa.me/201283865399)
-- ✈️ **Telegram:** [+20 128 386 5399](https://t.me/+201283865399)
-- 📸 **Instagram:** [@priv._h_ahmmed](https://www.instagram.com/priv._h_ahmmed?gwpx=dXVpMzU5eGFyczg3&utm_source=qr)
-- 📘 **Facebook:** [Ahmed Deeb](https://www.facebook.com/share/1G7hmb99k1/?mibextid=wwXIfr)
-- 📧 **Email:** [dyba8561@gmail.com](mailto:dyba8561@gmail.com)
+---
+
+## 🎓 Certificates | الشهادات
+
+- **Anthropic Claude Academy** — Claude 101 · Claude Code 101 · Build an MCP Server · AI Capabilities and Limitations · AI Fluency: Framework & Foundations
+- **IBM SkillsBuild** — AI Fundamentals · December 2026
+- **ITI / Creativa** — React Frontend Summer Training Track · October 2026
+
+---
+
+## 🤝 Let's Connect | تواصل معي
+
+Interested in computer vision, Arabic-language products, or a collaboration? You can reach me here.
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/ahmed-deeb-3187a7431"><img src="assets/btn-linkedin.png" width="23%" alt="LinkedIn profile" /></a>
+  <a href="https://github.com/xdeebx1"><img src="assets/btn-github.png" width="23%" alt="GitHub profile" /></a>
+  <a href="mailto:dyba8561@gmail.com"><img src="assets/btn-email.png" width="23%" alt="Contact via email" /></a>
+  <a href="https://wa.me/201283865399"><img src="assets/btn-whatsapp.png" width="23%" alt="Start WhatsApp chat" /></a>
+
+  <br/><br/>
+  <sub>Ahmed Deeb · أحمد ديب · Computer Science & Artificial Intelligence</sub>
+</div>
